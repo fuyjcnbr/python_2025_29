@@ -1,0 +1,27 @@
+[project]
+name = "microservice_2025_14"
+version = "0.1.0"
+description = "test project"
+readme = "readme.md"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi[standard]",
+    "uvicorn",
+    "PyJWT",
+    "pydantic",
+    "pytest",
+    "aiopg",
+    "aiohttp",
+    "torch",
+    "transformers",
+]
+
+[tool.uv.sources]
+torch = { index = "pytorch" }
+
+[[tool.uv.index]]
+# Optional name for the index.
+name = "pytorch"
+# Required URL for the index.
+url = "https://download.pytorch.org/whl/cu126"
+explicit = true
